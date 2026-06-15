@@ -1,0 +1,64 @@
+
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#container {
+    width: 850px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+}
+
+header {
+    background-color: brown;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: lightblue;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.foto-lewo {
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+.foto-prawo {
+    float: right;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.clear {
+    clear: both;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    font-style: italic;
+}
